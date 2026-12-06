@@ -1,0 +1,11 @@
+Suara latar permainan (diolah: dijadikan loop mulus dengan crossfade 2 detik dan dikecilkan ke 96 kbps).
+
+angin-gurun.mp3
+  Sumber: Mixkit, "Wind blowing ambience" (mixkit-wind-blowing-ambience-2658)
+  https://mixkit.co/free-sound-effects/
+
+alam-oasis.mp3
+  Sumber: Mixkit, "Natural ambience with flowing water and birds" (mixkit-natural-ambience-with-flowing-water-and-birds-61)
+  https://mixkit.co/free-sound-effects/
+
+Lisensi: Mixkit Sound Effects Free License. Baca syaratnya di https://mixkit.co/license/ sebelum menyebarkan atau memakai ulang berkas ini di luar game.
