@@ -222,7 +222,7 @@ body::after{content:"";position:fixed;right:14px;bottom:calc(12px + env(safe-are
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
-const KEY="pnata_cinta_rasul_v1",DEV=/[?&]buka=semua/.test(location.search);
+const KEY="pnata_cinta_rasul_v1",DEV=false;
 const MODES=[["tts","TTS","Jawab petunjuk dan lengkapi kotak-kotaknya."],["bk","Berburu Kata","Temukan kata-kata tersembunyi."],["mt","Pasangkan Tokoh dan Kisahnya","Temukan pasangan yang tepat."]];
 const PROF={adik:{label:"ADIK",grade:"Kelas 1–3"},kakak:{label:"KAKAK",grade:"Kelas 4–6"}};
 const REG=GAME_DATA.regions,AVAILABLE={tts:true,bk:true,mt:true};
