@@ -20,6 +20,6 @@ Tanpa akun dan tanpa server: progres tersimpan di browser (localStorage). Bisa d
 - Efek benar/salah dibuat dengan kode (Web Audio), tanpa berkas.
 
 ## Catatan
-Materi dalil dan rujukan di bank soal berstatus draf kerja proyek dan perlu pemeriksaan akhir sebelum diedarkan luas.
+Materi dalil dan rujukan dalam game ini disusun sebagai bagian dari upaya menghadirkan pembelajaran yang berlandaskan Al-Qur’an dan Sunnah sesuai pemahaman Ahlus Sunnah wal Jama’ah.
 
 © P’Nata. Semua hak dilindungi kecuali dinyatakan lain untuk aset pihak ketiga di atas.
